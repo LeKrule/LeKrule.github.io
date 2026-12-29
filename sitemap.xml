@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://adrianmedina.design/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://adrianmedina.design/assets/img/forte/cover.jpg</image:loc></image:image>
     <image:image><image:loc>https://adrianmedina.design/assets/img/todoo/cover.jpg</image:loc></image:image>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://adrianmedina.design/work/ai-agent-workspace.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://adrianmedina.design/assets/img/ai-agent-workspace/cover.jpg</image:loc></image:image>
     <image:image><image:loc>https://adrianmedina.design/assets/img/ai-agent-workspace/office-en.jpg</image:loc></image:image>
