@@ -98,7 +98,7 @@
 
 /* ---------- Sobre mí ---------- */
 .portrait { margin: 20px 0 28px; width: min(100%, 320px, 32svh); }
-.portrait img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 14px; filter: grayscale(1); }
+.portrait img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 14px; }
 .prose { max-width: 64ch; }
 .prose p { margin: 0 0 16px; }
 .prose p:last-child { margin-bottom: 0; }
