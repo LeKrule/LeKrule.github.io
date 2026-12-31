@@ -64,12 +64,12 @@
     document.querySelectorAll(".toc, .status").forEach((el) => tag(el, i++));
     i += 2;   // pausa breve antes de la columna derecha
     document.querySelectorAll("#work > .label, #work > .case, .main > section:not(#work), .main > .foot")
-      .forEach((el, k) => tag(el, i + k * 2.4));   // 170 ms entre bloques grandes
+      .forEach((el, k) => tag(el, i + k * 2.4));   // unos 70 ms entre bloques grandes
     addEventListener("animationend", (e) => e.target.classList.add("in-done"));
-    // arranca con la tipografía y la primera imagen listas (como mucho 700 ms)
+    // arranca con la tipografía y la primera imagen listas (como mucho 400 ms)
     const cover = document.querySelector(".case img");
     const ready = Promise.all([document.fonts.ready, cover?.decode ? cover.decode().catch(() => {}) : 0]);
-    Promise.race([ready, new Promise((r) => setTimeout(r, 700))])
+    Promise.race([ready, new Promise((r) => setTimeout(r, 400))])
       .then(() => requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add("go"))));
   }
 })();
